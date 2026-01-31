@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "config": "*",
-    "eslint": "^8.12.0",
+    "eslint": "^9.26.0",
     "prisma": "^4.14.1",
     "rimraf": "^3.0.2",
     "tsconfig": "*",
